@@ -16,11 +16,6 @@ main:
   - title: "About the lab"
     url: /lab/    
 
-  - title: "CV"
-    #url: /cv/
-    url: /files/Miura_CV.pdf
-    
-
   - title: "Teaching"
     url: /teaching/    
     
