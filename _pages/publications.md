@@ -50,12 +50,6 @@ author_profile: true
       <a class="paper-link" href="{{ report.url }}">Read reanalysis <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
       <a href="{{ report.repository }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
     </div>
-    <details>
-      <summary>Figure text</summary>
-      <ol>
-        {% for step in report.steps %}<li>{{ step | escape }}</li>{% endfor %}
-      </ol>
-    </details>
   </section>
   {% endif %}
   {% endfor %}

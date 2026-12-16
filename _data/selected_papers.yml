@@ -35,9 +35,3 @@
     width: 1574
     height: 356
     alt: From archived publication to reusable analysis. The diagram follows the published PL-Seq study through data recovery, recomputation, reanalysis and reuse.
-    steps:
-      - Published study — Paper, supplements, SRA accessions and BEDs
-      - Recover — Map samples, audit files and reconstruct missing context
-      - Recompute — FASTQ to dm6 BAM, with long and short molecule filters
-      - Reanalyze — Replicate-level effects and BH-adjusted q values
-      - Reuse — Read-level figures, Quarto, GitHub, Zenodo and preprint

@@ -201,17 +201,6 @@
         font-size: 0.9rem;
       }
     }
-
-    details {
-      margin-top: 0.8rem;
-      font-size: 0.9rem;
-
-      summary {
-        width: fit-content;
-        cursor: pointer;
-        color: $accent;
-      }
-    }
   }
 
   @include breakpoint($medium) {
