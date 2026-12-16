@@ -1,0 +1,43 @@
+- id: apalord
+  title: Leveraging long read RNA-seq to decipher neuronal regulation of alternative polyadenylation
+  authors: Zhiping Zhang, Heather Glatt-Deeley, Lehan Zou, Dongyuan Song & Pedro Miura
+  journal: Nature Communications
+  volume: 17
+  article: 10171
+  url: https://www.nature.com/articles/s41467-026-76377-8
+  image: zhang-2026-apalord.png
+  width: 1432
+  height: 596
+  summary: We developed APALORD to map RNA ends. As human stem cells became neurons, they increasingly used sites that produce longer RNAs.
+  date: "2026-08-25"
+  open_access: true
+
+- id: pl-seq
+  title: Coordination of alternative splicing and alternative polyadenylation revealed by targeted long read sequencing
+  authors: Zhiping Zhang, Bongmin Bae, Winston H. Dredge & Pedro Miura
+  journal: Nature Communications
+  volume: 14
+  article: 5506
+  url: https://www.nature.com/articles/s41467-023-41207-8
+  image: zhang-2023-pl-seq.png
+  width: 1418
+  height: 748
+  preview_height: 602
+  summary: In fruit flies, PL-Seq revealed a link between which exons an RNA molecule contains and where it ends.
+  date: "2023-09-07"
+  open_access: true
+  reanalysis:
+    title: Reproducible reanalysis of targeted long-read RNA sequencing data improves statistical inference and read-level visualization
+    author: Pedro Miura
+    url: https://uconnmiura.github.io/PLSeq-reanalysis/
+    repository: https://github.com/UConnMiura/PLSeq-reanalysis
+    image: pl-seq-reanalysis.png
+    width: 1574
+    height: 356
+    alt: From archived publication to reusable analysis. The diagram follows the published PL-Seq study through data recovery, recomputation, reanalysis and reuse.
+    steps:
+      - Published study — Paper, supplements, SRA accessions and BEDs
+      - Recover — Map samples, audit files and reconstruct missing context
+      - Recompute — FASTQ to dm6 BAM, with long and short molecule filters
+      - Reanalyze — Replicate-level effects and BH-adjusted q values
+      - Reuse — Read-level figures, Quarto, GitHub, Zenodo and preprint

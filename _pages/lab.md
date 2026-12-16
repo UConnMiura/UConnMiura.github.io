@@ -7,6 +7,8 @@ author_profile: true
 
 ## A Brief History of the Miura lab
 
+<p style="font-size: 0.9em; color: #606970;"><time datetime="2023-07-24">July 24, 2023</time></p>
+
 “Progress in science depends on new techniques, new discoveries and new ideas, probably in that order”- _Sydney Brenner_
 
 As my lab approaches 10 yrs of age, I’ve found that our progress has mirrored this saying quite closely. Our progress has been dependent on the maturation of two groundbreaking technologies– RNA-Seq and CRISPR gene editing. These enabled our new discoveries. As for “new ideas”, they haven’t been at the forefront except as a starting motivation to try something out. One thing missing from the Brenner aphorism is “people”– scientific progress in our lab has only been possible because of the great trainees we’ve been lucky to have in the group. I attribute the bulk of our progress to the hard work and passion of the [trainees](/markdown/).  

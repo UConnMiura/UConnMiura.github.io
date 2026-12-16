@@ -8,6 +8,21 @@ redirect_from:
 ---
 ## Miura lab through the years  
 
+### November 2026: Celebrating Allison’s F31!
+![Five people gathered in front of a whiteboard to celebrate Allison’s F31 fellowship.](/images/allison-f31-celebration.png){: .align-center width="640" height="534"}
+
+### October 2026: Abigail Yang wins the Best Poster Award at William & Mary’s Undergraduate Research Symposium!
+![Abigail Yang holding a certificate beside her research poster.](/images/abigail-yang-poster-october-2026.png){: .align-center width="640" height="480"}
+
+### Summer 2026: Rohith Lanka at the HRP poster session
+![Rohith Lanka presenting a research poster at the HRP summer session.](/images/rohith-lanka-hrp-summer-2026.jpg){: .align-center width="420" height="560"}
+
+### July 2026: Birthday celebrations
+![Two people wearing birthday headbands behind a table of cookies.](/images/birthday-celebrations-july-2026.jpg){: .align-center width="420" height="618"}
+
+### June 2026: Paper acceptance, congrats Zhiping!
+![Three people smiling together in the lab.](/images/zhiping-paper-acceptance-june-2026.jpg){: .align-center width="420" height="560"}
+
 ### 2023: Yale RNA Center Annual Retreat
 ![image of Yale Retreat](/images/Yale_RNA_retreat_23.jpg){: .align-center width = "300px"}
 

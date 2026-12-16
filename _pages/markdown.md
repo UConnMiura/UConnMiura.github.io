@@ -47,11 +47,6 @@ redirect_from:
 
 <br>
 <br>
----
-
-
-### Steven Chen
-* UConn Undergraduate Researcher (2023- )
 
 ---
 
@@ -76,12 +71,12 @@ redirect_from:
 * Dr. David Knupp
   * Molecular Biosciences PhD (2016-2021)
   * currently Scientist at IDT (Boulder, Colorado).
-* Winston Cuddleston
+* Dr. Winston H. Cuddleston
   * UNR Molecular Biosciences MSc (2018-2020)
-  * currently PhD student at Icahn School of Medicine at Mt. Sinai 
+  * Postdoc at the University of Washington.
 * Dr. Hannah Gruner
   * UNR Molecular Biosciences PhD (2014-2018).
-  * currently postdoc in Davidson lab, Swathmore College
+  * Currently [Assistant Professor of Biology at Alfred University](https://www.alfred.edu/academics/faculty-staff/profiles/gruner-hannah-n.cfm).
 * Dr. Daphne Cooper
   * Postdoctoral Researcher (2016 - 2018)
   * Currently Sales Consultant at 10X Genomics
@@ -92,6 +87,21 @@ redirect_from:
   * Postdoctoral Researcher (2015)
 
 ### Former Undergrads and technicians
+* Abigail Yang
+  * Summer student (2026)
+  * Undergraduate at William & Mary
+
+* Steven Chen
+  * UConn Undergraduate Researcher / Scientific Technician (2023–2025)
+  * Currently a medical student at the University of Virginia.
+
+* Eric Elliott
+  * UConn Undergraduate Researcher / Scientific Technician (2023–2025)
+  * Currently a medical student at the University of Connecticut.
+
+* Rohith Lanka
+  * UConn Undergraduate Researcher (2023–2025)
+
 * Maeve Nave
   * Scientific Technician and lab manager (2021-2022)
   * Currently PhD student at UNR.
@@ -126,7 +136,7 @@ redirect_from:
 
 * Dr. Mariela Cortés López
   * Undergraduate Researcher and Scientific Technician (2015- 2017).
-  * Currently postdoc at NY Genome Center.
+  * Now a faculty member leading the [Cortés López Lab](https://www.helmholtz-munich.de/en/icb/mariela-cortes-lopez) at Helmholtz Munich and LMU Children’s Hospital.
 
 * Dr. Maebh Lynch
   * International Undergraduate Research Program (IURP) (2015-2016)
